@@ -73,7 +73,7 @@
                     android:autoLink="web"
                     android:clickable="true"
                     android:focusable="true"
-                    android:text="https://github.com/yourusername/VoltMeterMY"
+                    android:text="https://github.com/amirariffin/Individual_amir"
                     android:textColor="@color/primary_blue"
                     android:textSize="14sp"
                     android:textStyle="bold" />
