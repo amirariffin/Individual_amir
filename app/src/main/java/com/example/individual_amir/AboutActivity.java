@@ -24,9 +24,12 @@ public class AboutActivity extends AppCompatActivity {
         setContentView(R.layout.activity_about);
         setTitle("About Application");
 
+        // Enable top-left ActionBar back arrow
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+        }
 
         TextView textGithubUrl = findViewById(R.id.textGithubUrl);
-        Button btnBackAbout = findViewById(R.id.btnBackAbout);
 
         // Explicit browser Intent fallback when URL is clicked
         textGithubUrl.setOnClickListener(new View.OnClickListener() {
@@ -38,11 +41,11 @@ public class AboutActivity extends AppCompatActivity {
             }
         });
 
-        btnBackAbout.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                finish();
-            }
-        });
+    }
+
+    @Override
+    public boolean onSupportNavigateUp() {
+        finish();
+        return true;
     }
 }

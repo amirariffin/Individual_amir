@@ -121,13 +121,5 @@
                     android:textSize="13sp" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
-
-        <Button
-            android:id="@+id/btnBackAbout"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:backgroundTint="@color/text_dark"
-            android:text="Back to Home"
-            android:textColor="@color/white" />
     </LinearLayout>
 </ScrollView>

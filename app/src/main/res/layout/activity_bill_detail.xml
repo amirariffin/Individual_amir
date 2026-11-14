@@ -111,15 +111,6 @@
                     android:text="Delete Record"
                     android:textColor="@color/white"
                     android:textStyle="bold" />
-
-                <Button
-                    android:id="@+id/btnBackDetail"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="8dp"
-                    android:backgroundTint="@color/text_muted"
-                    android:text="Back"
-                    android:textColor="@color/white" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
     </LinearLayout>

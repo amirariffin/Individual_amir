@@ -60,7 +60,10 @@ public class BillDetailActivity extends AppCompatActivity {
         textDetailFinalCost = findViewById(R.id.textDetailFinalCost);
         btnUpdateBill = findViewById(R.id.btnUpdateBill);
         btnDeleteBill = findViewById(R.id.btnDeleteBill);
-        btnBackDetail = findViewById(R.id.btnBackDetail);
+
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+        }
 
         ArrayAdapter<String> monthAdapter = new ArrayAdapter<>(this,
                 android.R.layout.simple_spinner_dropdown_item, months);
@@ -135,14 +138,12 @@ public class BillDetailActivity extends AppCompatActivity {
             }
         });
 
-        btnBackDetail.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                finish();
-            }
-        });
     }
-
+    @Override
+    public boolean onSupportNavigateUp() {
+        finish();
+        return true;
+    }
     private void loadBillDetails() {
         SQLiteDatabase db = dbHelper.getReadableDatabase();
         Cursor cursor = db.rawQuery("SELECT * FROM bills WHERE id = ?", new String[]{String.valueOf(billId)});
